@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source_files": 8838,
+  "datasets": [
+    {
+      "sensor": "GPR_IMAGES",
+      "files": 2958,
+      "uncompressed_bytes": 95797782,
+      "archive": "GPR_IMAGES.zip",
+      "archive_bytes": 79003862,
+      "archive_sha256": "7cadae9129d82b6a55b56d6865998a12c2fdc4b91af9f3ae6f7a3c9bae3e3e0d",
+      "parts": [
+        {
+          "file": "GPR_IMAGES.zip",
+          "bytes": 79003862,
+          "sha256": "7cadae9129d82b6a55b56d6865998a12c2fdc4b91af9f3ae6f7a3c9bae3e3e0d"
+        }
+      ]
+    },
+    {
+      "sensor": "IR_IMAGES",
+      "files": 1960,
+      "uncompressed_bytes": 244278306,
+      "archive": "IR_IMAGES.zip",
+      "archive_bytes": 210341609,
+      "archive_sha256": "6d114973ebf216f842b987d17ef8a78d30f087198680c65c3e0365aefacbf457",
+      "parts": [
+        {
+          "file": "IR_IMAGES.zip",
+          "bytes": 210341609,
+          "sha256": "6d114973ebf216f842b987d17ef8a78d30f087198680c65c3e0365aefacbf457"
+        }
+      ]
+    },
+    {
+      "sensor": "RGB_IMAGES",
+      "files": 1960,
+      "uncompressed_bytes": 5784101255,
+      "archive": "RGB_IMAGES.zip",
+      "archive_bytes": 5607601857,
+      "archive_sha256": "f6eea8f4278d09b18086472a40d3c38d530240733df1760eb8ffc98377dc5b92",
+      "parts": [
+        {
+          "file": "RGB_IMAGES.zip.001",
+          "bytes": 1800000000,
+          "sha256": "dec5d1c0c2ccb81df7550d436d45e621bd678cdda6d1f56f99299dd523f86e10"
+        },
+        {
+          "file": "RGB_IMAGES.zip.002",
+          "bytes": 1800000000,
+          "sha256": "eb7459686ee28aca802d4ae31ba4a998029411ca56d83a71ef085aac65df6248"
+        },
+        {
+          "file": "RGB_IMAGES.zip.003",
+          "bytes": 1800000000,
+          "sha256": "fccc1c8c5eb42cd920573306cb371124e88fa73a3ce2b3f53f1cec417a5e0772"
+        },
+        {
+          "file": "RGB_IMAGES.zip.004",
+          "bytes": 207601857,
+          "sha256": "00064d636407b250be3f398cd22166924b497c8f1b7c1c7fad43175ed3eb6236"
+        }
+      ]
+    },
+    {
+      "sensor": "THERMAL_IMAGES",
+      "files": 1960,
+      "uncompressed_bytes": 5482491137,
+      "archive": "THERMAL_IMAGES.zip",
+      "archive_bytes": 4743224781,
+      "archive_sha256": "cfd6133244161e3e3a5efdb7b0e13f842d935c7a8205516eb1fb060285b6ce54",
+      "parts": [
+        {
+          "file": "THERMAL_IMAGES.zip.001",
+          "bytes": 1800000000,
+          "sha256": "88e2b3528f25352aca950acfa79f745cc42bb6099a79f1b994db6fcfc5251057"
+        },
+        {
+          "file": "THERMAL_IMAGES.zip.002",
+          "bytes": 1800000000,
+          "sha256": "0b73ec2e60a238ec862ecbf50add2300e3ea7d2606d5b315a1f7a09cc36a447c"
+        },
+        {
+          "file": "THERMAL_IMAGES.zip.003",
+          "bytes": 1143224781,
+          "sha256": "28bf27c44915fd26d94f3a090121e2290e32a8595ef183dc3804d46626ad94a3"
+        }
+      ]
+    }
+  ]
+}
