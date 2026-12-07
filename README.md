@@ -1,20 +1,39 @@
 # Landmine-engineering-research
 This repository contains the data used in the code and in the experiments performed in the Classification Of Explosive Artifacts Using Multi-Agent Systems research. Each sensor modality – RGB, Infrared/Thermal (IR) and Ground Penetrating Radar (GPR) – is processed by a specialized agent.
 
-## Updated sensor datasets
+## Sensor folders
 
-The four datasets contain **8,838 files**. All images, annotations, caches, and original training/validation/test folders are preserved. Archives contain a top-level folder matching the sensor name.
+All **8,838 original files** are organized in four browsable sensor folders. Each sensor preserves its three original dataset splits and all nested image, class, and annotation folders.
 
-| Sensor | Files | ZIP size (bytes) | Download files |
-|---|---:|---:|---|
-| GPR_IMAGES | 2,958 | 79,003,862 | `GPR_IMAGES.zip` |
-| IR_IMAGES | 1,960 | 210,341,609 | `IR_IMAGES.zip` |
-| RGB_IMAGES | 1,960 | 5,607,601,857 | `RGB_IMAGES.zip.001`, `RGB_IMAGES.zip.002`, `RGB_IMAGES.zip.003`, `RGB_IMAGES.zip.004` |
-| THERMAL_IMAGES | 1,960 | 4,743,224,781 | `THERMAL_IMAGES.zip.001`, `THERMAL_IMAGES.zip.002`, `THERMAL_IMAGES.zip.003` |
+```text
+GPR_IMAGES/
+  test/
+  train/
+  valid/
+IR_IMAGES/
+  TEST.DATA/
+  TRAIN.DATA/
+  VAL.DATA/
+RGB_IMAGES/
+  TEST.DATA/
+  TRAIN.DATA/
+  VAL.DATA/
+THERMAL_IMAGES/
+  TEST.DATA/
+  TRAIN.DATA/
+  VAL.DATA/
+```
 
-### Download and extract
+| Sensor folder | Original files | Bytes |
+|---|---:|---:|
+| [GPR_IMAGES](GPR_IMAGES/) | 2,958 | 95,797,782 |
+| [IR_IMAGES](IR_IMAGES/) | 1,960 | 244,278,306 |
+| [RGB_IMAGES](RGB_IMAGES/) | 1,960 | 5,784,101,255 |
+| [THERMAL_IMAGES](THERMAL_IMAGES/) | 1,960 | 5,482,491,137 |
 
-Install Git LFS, then clone this repository and retrieve its LFS data:
+## Download
+
+Images, binary caches, and the large RGB and THERMAL JSON annotations are stored with Git LFS at their original paths. GPR text labels and IR JSON annotations are stored as ordinary Git files. To obtain the complete data:
 
 ```sh
 git lfs install
@@ -23,17 +42,6 @@ cd Landmine-engineering-research
 git lfs pull
 ```
 
-GPR and IR are ordinary ZIP files. RGB and THERMAL are split ZIP archives, with each part below 1.8 GB. Download **every part** of the required sensor. The `.001`, `.002`, etc. files must be joined in numerical order before extraction; they are not independent ZIP files.
+No ZIP reconstruction or extraction is needed. GitHub's source archive download may contain LFS pointers, so use Git LFS to retrieve the full dataset. `DATASET_MANIFEST.json` records the relative path, original byte size, SHA-256 hash, and storage type of every file.
 
-**Windows:** double-click `reconstruir_zip.bat` after downloading all four datasets. It joins RGB and THERMAL, validates the SHA-256 hashes of all four ZIP files, and leaves the download parts in place. Then extract each resulting ZIP using Windows or a ZIP64-capable archive utility.
-
-**Linux/macOS:** join the split files with:
-
-```sh
-cat RGB_IMAGES.zip.001 RGB_IMAGES.zip.002 RGB_IMAGES.zip.003 RGB_IMAGES.zip.004 > RGB_IMAGES.zip
-cat THERMAL_IMAGES.zip.001 THERMAL_IMAGES.zip.002 THERMAL_IMAGES.zip.003 > THERMAL_IMAGES.zip
-```
-
-Use `DATASET_MANIFEST.json` to check the size and SHA-256 hash of each download and reconstructed ZIP. Do not rely on GitHub's **Download ZIP** button to include LFS content. Allow at least 35 GB of free disk space to keep the downloads, reconstruct both large ZIP files, and extract all four datasets.
-
-**En Windows:** descarga todos los archivos, ejecuta `reconstruir_zip.bat` y extrae los cuatro ZIP resultantes. El programa comprueba su integridad y conserva las partes descargadas.
+**Organizacion:** abre la carpeta de cada sensor para ver sus tres subconjuntos y sus archivos. Los nombres y el contenido original se conservaron. Para descargar los datos completos, utiliza los comandos de Git LFS anteriores.
